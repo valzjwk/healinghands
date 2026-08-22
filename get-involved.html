@@ -32,17 +32,68 @@
 
       <nav class="nav-menu" aria-label="Main Navigation">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link">About Us</a>
-        <a href="initiatives.html" class="nav-link">Initiatives</a>
-        <a href="events.html" class="nav-link">Events</a>
+        
+        <div class="nav-item-dropdown">
+          <a href="about.html" class="nav-link nav-link-with-chevron">
+            About Us
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="about.html#story" class="dropdown-item">Our Story & Vision</a>
+            <a href="about.html#team" class="dropdown-item">Executive Board</a>
+            <a href="impact.html" class="dropdown-item">Community Impact</a>
+          </div>
+        </div>
+
+        <div class="nav-item-dropdown">
+          <a href="initiatives.html" class="nav-link nav-link-with-chevron">
+            Initiatives
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="initiatives.html#sync-health-fest" class="dropdown-item">SYNC Health Fest</a>
+            <a href="initiatives.html#be-the-match" class="dropdown-item">Project Be The Match</a>
+          </div>
+        </div>
+
+        <div class="nav-item-dropdown">
+          <a href="events.html" class="nav-link nav-link-with-chevron">
+            Events
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="events.html" class="dropdown-item">Upcoming Events</a>
+            <a href="impact.html#gallery" class="dropdown-item">Event Gallery</a>
+          </div>
+        </div>
+
         <a href="merch.html" class="nav-link">Merch</a>
-        <a href="get-involved.html" class="nav-link active">Get Involved</a>
+
+        <div class="nav-item-dropdown">
+          <a href="get-involved.html" class="nav-link nav-link-with-chevron">
+            Get Involved
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="get-involved.html#join" class="dropdown-item">Join as a Member</a>
+            <a href="get-involved.html#partner" class="dropdown-item">Partner / Sponsor Us</a>
+          </div>
+        </div>
+
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="get-involved.html#join" class="btn btn-outline-primary btn-sm">Join Us</a>
-        <a href="get-involved.html#partner" class="btn btn-primary btn-sm">Partner With Us</a>
+        <a href="get-involved.html#join" class="btn btn-primary btn-sm">Join Us</a>
+        <a href="get-involved.html#partner" class="btn btn-outline-primary btn-sm">Partner With Us</a>
       </div>
 
       <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -54,14 +105,15 @@
   </header>
 
   <div class="mobile-nav-overlay"></div>
-  <div class="mobile-nav-drawer">
+  <div class="mobile-nav-drawer" aria-label="Mobile Navigation Drawer">
     <div class="mobile-nav-links">
       <a href="index.html" class="mobile-nav-link">Home</a>
       <a href="about.html" class="mobile-nav-link">About Us</a>
       <a href="initiatives.html" class="mobile-nav-link">Initiatives</a>
       <a href="events.html" class="mobile-nav-link">Events</a>
+      <a href="impact.html" class="mobile-nav-link">Community Impact</a>
       <a href="merch.html" class="mobile-nav-link">Merch</a>
-      <a href="get-involved.html" class="mobile-nav-link active">Get Involved</a>
+      <a href="get-involved.html" class="mobile-nav-link">Get Involved</a>
       <a href="contact.html" class="mobile-nav-link">Contact</a>
     </div>
     <div class="mobile-nav-actions">
@@ -223,6 +275,69 @@
           </div>
 
         </div>
+
+        <!-- Membership Application Form Card -->
+        <div class="reveal" id="membership-form" style="max-width: 680px; margin: 0 auto 4rem auto;">
+          <div class="form-card" style="background: var(--white); border-radius: var(--radius-xl); padding: 2.5rem; border: 1.5px solid var(--primary-200); box-shadow: var(--shadow-md);">
+            <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--slate-900);">Apply for Youth Membership</h3>
+            <p style="font-size: 0.9rem; color: var(--slate-600); margin-bottom: 1.75rem;">
+              Fill in the form below to apply as a member of Healing Hands Rotaract Club (Ages 18–30).
+            </p>
+
+            <form data-validate data-form-type="membership">
+              <div class="form-grid" style="margin-bottom: 1.25rem; display: grid; grid-template-columns: 1fr; gap: 1.25rem;">
+                <div class="form-group">
+                  <label class="form-label" for="memName">Full Name <span class="required">*</span></label>
+                  <input type="text" id="memName" class="form-control" placeholder="e.g. Maya Lin" required>
+                  <span class="form-error-msg">Please enter your name.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="memEmail">Email Address <span class="required">*</span></label>
+                  <input type="email" id="memEmail" class="form-control" placeholder="maya.lin@example.com" required>
+                  <span class="form-error-msg">Please enter a valid email.</span>
+                </div>
+              </div>
+
+              <div class="form-grid grid-2" style="margin-bottom: 1.25rem; display: grid; gap: 1.25rem;">
+                <div class="form-group">
+                  <label class="form-label" for="memPhone">Contact Number <span class="required">*</span></label>
+                  <input type="tel" id="memPhone" class="form-control" placeholder="e.g. 91234567" required>
+                  <span class="form-error-msg">Please enter your phone number.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="memAge">Age (Ages 18–30) <span class="required">*</span></label>
+                  <input type="number" id="memAge" class="form-control" min="18" max="30" placeholder="e.g. 20" required>
+                  <span class="form-error-msg">Eligibility age is 18–30.</span>
+                </div>
+              </div>
+
+              <div class="form-grid grid-2" style="margin-bottom: 1.25rem; display: grid; gap: 1.25rem;">
+                <div class="form-group">
+                  <label class="form-label" for="memSchool">Institution / Organization <span class="required">*</span></label>
+                  <input type="text" id="memSchool" class="form-control" placeholder="e.g. NUS / NTU / Republic Poly" required>
+                  <span class="form-error-msg">Please enter your school or organization.</span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="memInterest">Primary Area of Interest</label>
+                  <select id="memInterest" class="form-select">
+                    <option value="bmdp">Project Be The Match (BMDP awareness)</option>
+                    <option value="sync">SYNC Health Fest carnivals</option>
+                    <option value="both">Both core health initiatives</option>
+                    <option value="comms">Marketing, Media & Design</option>
+                    <option value="ops">Logistics, Admin & Operations</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-bottom: 1.75rem;">
+                <label class="form-label" for="memNotes">Why do you want to join Healing Hands? <span class="required">*</span></label>
+                <textarea id="memNotes" class="form-textarea" rows="3" placeholder="Tell us briefly about your interest in healthcare advocacy..." required style="width: 100%; border: 1.5px solid var(--slate-200); border-radius: var(--radius-md); padding: 0.75rem; font-family: var(--font-body); font-size: 0.95rem; resize: vertical; outline: none; transition: border-color var(--transition-fast);"></textarea>
+                <span class="form-error-msg">Please share your motivation with us.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+            </form>
+          </div>
 
         <!-- Additional Help / Info Box -->
         <div style="background: var(--slate-50); padding: 1.75rem 2rem; border-radius: var(--radius-lg); border: 1px solid var(--slate-200); max-width: 960px; margin: 0 auto 3rem auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem;" class="reveal">

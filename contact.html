@@ -32,17 +32,68 @@
 
       <nav class="nav-menu" aria-label="Main Navigation">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link">About Us</a>
-        <a href="initiatives.html" class="nav-link">Initiatives</a>
-        <a href="events.html" class="nav-link">Events</a>
+        
+        <div class="nav-item-dropdown">
+          <a href="about.html" class="nav-link nav-link-with-chevron">
+            About Us
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="about.html#story" class="dropdown-item">Our Story & Vision</a>
+            <a href="about.html#team" class="dropdown-item">Executive Board</a>
+            <a href="impact.html" class="dropdown-item">Community Impact</a>
+          </div>
+        </div>
+
+        <div class="nav-item-dropdown">
+          <a href="initiatives.html" class="nav-link nav-link-with-chevron">
+            Initiatives
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="initiatives.html#sync-health-fest" class="dropdown-item">SYNC Health Fest</a>
+            <a href="initiatives.html#be-the-match" class="dropdown-item">Project Be The Match</a>
+          </div>
+        </div>
+
+        <div class="nav-item-dropdown">
+          <a href="events.html" class="nav-link nav-link-with-chevron">
+            Events
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="events.html" class="dropdown-item">Upcoming Events</a>
+            <a href="impact.html#gallery" class="dropdown-item">Event Gallery</a>
+          </div>
+        </div>
+
         <a href="merch.html" class="nav-link">Merch</a>
-        <a href="get-involved.html" class="nav-link">Get Involved</a>
-        <a href="contact.html" class="nav-link active">Contact</a>
+
+        <div class="nav-item-dropdown">
+          <a href="get-involved.html" class="nav-link nav-link-with-chevron">
+            Get Involved
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="get-involved.html#join" class="dropdown-item">Join as a Member</a>
+            <a href="get-involved.html#partner" class="dropdown-item">Partner / Sponsor Us</a>
+          </div>
+        </div>
+
+        <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="get-involved.html#join" class="btn btn-outline-primary btn-sm">Join Us</a>
-        <a href="get-involved.html#partner" class="btn btn-primary btn-sm">Partner With Us</a>
+        <a href="get-involved.html#join" class="btn btn-primary btn-sm">Join Us</a>
+        <a href="get-involved.html#partner" class="btn btn-outline-primary btn-sm">Partner With Us</a>
       </div>
 
       <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -54,15 +105,16 @@
   </header>
 
   <div class="mobile-nav-overlay"></div>
-  <div class="mobile-nav-drawer">
+  <div class="mobile-nav-drawer" aria-label="Mobile Navigation Drawer">
     <div class="mobile-nav-links">
       <a href="index.html" class="mobile-nav-link">Home</a>
       <a href="about.html" class="mobile-nav-link">About Us</a>
       <a href="initiatives.html" class="mobile-nav-link">Initiatives</a>
       <a href="events.html" class="mobile-nav-link">Events</a>
+      <a href="impact.html" class="mobile-nav-link">Community Impact</a>
       <a href="merch.html" class="mobile-nav-link">Merch</a>
       <a href="get-involved.html" class="mobile-nav-link">Get Involved</a>
-      <a href="contact.html" class="mobile-nav-link active">Contact</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
     </div>
     <div class="mobile-nav-actions">
       <a href="get-involved.html#join" class="btn btn-primary">Join as a Member</a>
@@ -124,57 +176,6 @@
             </a>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================================================
-       CONTACT FORM SECTION
-       ========================================================================= -->
-  <section class="section section-bg-white">
-    <div class="container" style="max-width: 800px;">
-      <div class="form-card reveal">
-        <div class="badge badge-primary">Send a Message</div>
-        <h3 style="font-size: 1.65rem; margin-bottom: 0.5rem;">We’re Here to Help</h3>
-        <p style="font-size: 0.95rem; color: var(--slate-600); margin-bottom: 2rem;">
-          Whether you are inquiring about youth membership, volunteering, SYNC Health Fest, or Project Be The Match, drop us a message below.
-        </p>
-
-        <form data-validate data-form-type="contact">
-          <div class="form-grid" style="margin-bottom: 1.25rem;">
-            <div class="form-group">
-              <label class="form-label" for="contactName">Your Name <span class="required">*</span></label>
-              <input type="text" id="contactName" class="form-control" placeholder="e.g. Jordan Lee" required>
-              <span class="form-error-msg">Please enter your name.</span>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="contactEmail">Email Address <span class="required">*</span></label>
-              <input type="email" id="contactEmail" class="form-control" placeholder="jordan@example.com" required>
-              <span class="form-error-msg">Please provide a valid email.</span>
-            </div>
-          </div>
-
-          <div class="form-group" style="margin-bottom: 1.25rem;">
-            <label class="form-label" for="contactSubject">Subject / Inquiry Type <span class="required">*</span></label>
-            <select id="contactSubject" class="form-select" required>
-              <option value="">Select a topic...</option>
-              <option value="general">General Question / Information</option>
-              <option value="volunteer">Youth Volunteer & Membership (Ages 18–30)</option>
-              <option value="sync-fest">SYNC Health Fest 2027 Collaboration</option>
-              <option value="be-the-match">Project Be The Match (BMDP / Blood Drive)</option>
-              <option value="sponsorship">Corporate Sponsorship & CSR</option>
-            </select>
-            <span class="form-error-msg">Please select a subject.</span>
-          </div>
-
-          <div class="form-group" style="margin-bottom: 1.75rem;">
-            <label class="form-label" for="contactMessage">Message <span class="required">*</span></label>
-            <textarea id="contactMessage" class="form-textarea" rows="4" placeholder="How can we assist you today? Please include details about your inquiry..." required></textarea>
-            <span class="form-error-msg">Please enter your message.</span>
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-        </form>
       </div>
     </div>
   </section>

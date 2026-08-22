@@ -112,8 +112,11 @@ function initStatsCounter() {
     const target = parseInt(el.getAttribute('data-target'), 10);
     const suffix = el.getAttribute('data-suffix') || '';
     const prefix = el.getAttribute('data-prefix') || '';
+    const noComma = el.getAttribute('data-no-comma') === 'true';
     const duration = 1800; // ms
     const startTime = performance.now();
+
+    const formatNum = (num) => noComma ? num.toString() : num.toLocaleString();
 
     function updateCount(currentTime) {
       const elapsed = currentTime - startTime;
@@ -123,12 +126,12 @@ function initStatsCounter() {
       const easeProgress = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
       const current = Math.floor(easeProgress * target);
 
-      el.textContent = `${prefix}${current.toLocaleString()}${suffix}`;
+      el.textContent = `${prefix}${formatNum(current)}${suffix}`;
 
       if (progress < 1) {
         requestAnimationFrame(updateCount);
       } else {
-        el.textContent = `${prefix}${target.toLocaleString()}${suffix}`;
+        el.textContent = `${prefix}${formatNum(target)}${suffix}`;
       }
     }
 

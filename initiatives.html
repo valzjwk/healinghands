@@ -32,17 +32,68 @@
 
       <nav class="nav-menu" aria-label="Main Navigation">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link">About Us</a>
-        <a href="initiatives.html" class="nav-link active">Initiatives</a>
-        <a href="events.html" class="nav-link">Events</a>
+        
+        <div class="nav-item-dropdown">
+          <a href="about.html" class="nav-link nav-link-with-chevron">
+            About Us
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="about.html#story" class="dropdown-item">Our Story & Vision</a>
+            <a href="about.html#team" class="dropdown-item">Executive Board</a>
+            <a href="impact.html" class="dropdown-item">Community Impact</a>
+          </div>
+        </div>
+
+        <div class="nav-item-dropdown">
+          <a href="initiatives.html" class="nav-link nav-link-with-chevron">
+            Initiatives
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="initiatives.html#sync-health-fest" class="dropdown-item">SYNC Health Fest</a>
+            <a href="initiatives.html#be-the-match" class="dropdown-item">Project Be The Match</a>
+          </div>
+        </div>
+
+        <div class="nav-item-dropdown">
+          <a href="events.html" class="nav-link nav-link-with-chevron">
+            Events
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="events.html" class="dropdown-item">Upcoming Events</a>
+            <a href="impact.html#gallery" class="dropdown-item">Event Gallery</a>
+          </div>
+        </div>
+
         <a href="merch.html" class="nav-link">Merch</a>
-        <a href="get-involved.html" class="nav-link">Get Involved</a>
+
+        <div class="nav-item-dropdown">
+          <a href="get-involved.html" class="nav-link nav-link-with-chevron">
+            Get Involved
+            <svg class="chevron-icon" width="10" height="6" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m1 1 4 4 4-4"/>
+            </svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="get-involved.html#join" class="dropdown-item">Join as a Member</a>
+            <a href="get-involved.html#partner" class="dropdown-item">Partner / Sponsor Us</a>
+          </div>
+        </div>
+
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <a href="get-involved.html#join" class="btn btn-outline-primary btn-sm">Join Us</a>
-        <a href="get-involved.html#partner" class="btn btn-primary btn-sm">Partner With Us</a>
+        <a href="get-involved.html#join" class="btn btn-primary btn-sm">Join Us</a>
+        <a href="get-involved.html#partner" class="btn btn-outline-primary btn-sm">Partner With Us</a>
       </div>
 
       <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
@@ -54,12 +105,13 @@
   </header>
 
   <div class="mobile-nav-overlay"></div>
-  <div class="mobile-nav-drawer">
+  <div class="mobile-nav-drawer" aria-label="Mobile Navigation Drawer">
     <div class="mobile-nav-links">
       <a href="index.html" class="mobile-nav-link">Home</a>
       <a href="about.html" class="mobile-nav-link">About Us</a>
-      <a href="initiatives.html" class="mobile-nav-link active">Initiatives</a>
+      <a href="initiatives.html" class="mobile-nav-link">Initiatives</a>
       <a href="events.html" class="mobile-nav-link">Events</a>
+      <a href="impact.html" class="mobile-nav-link">Community Impact</a>
       <a href="merch.html" class="mobile-nav-link">Merch</a>
       <a href="get-involved.html" class="mobile-nav-link">Get Involved</a>
       <a href="contact.html" class="mobile-nav-link">Contact</a>
@@ -80,7 +132,7 @@
         <span>/</span>
         <span class="current">Initiatives</span>
       </div>
-      <h1>Our Flagship Initiatives</h1>
+      <h1>Our Key Initiatives & Campaigns</h1>
       <p>
         Championing community wellness through <strong>SYNC (Stay Young, Nourished, and Connected) Health Fest</strong> and <strong>Project Be The Match</strong> bone marrow & blood donation awareness.
       </p>
@@ -94,7 +146,7 @@
     <div class="container">
       <div class="grid grid-2" style="align-items: center; margin-bottom: 4rem;">
         <div class="reveal">
-          <div class="badge badge-primary">Flagship Project Committee (SYNCCo)</div>
+          <div class="badge badge-primary">Key Project Committee (SYNCCo)</div>
           <h2 style="font-size: clamp(2rem, 3.8vw, 2.75rem); margin-bottom: 1.25rem;">
             SYNC Health Fest: <br><span class="text-gradient">Stay Young, Nourished, and Connected</span>
           </h2>
@@ -215,15 +267,15 @@
               <div style="display: flex; gap: 1rem; align-items: flex-start;">
                 <div style="width: 32px; height: 32px; border-radius: var(--radius-full); background: var(--primary-100); color: var(--primary-700); display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">1</div>
                 <div>
-                  <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">Age Range: 17 to 45 Years Old</h5>
-                  <p style="margin: 0; font-size: 0.9rem; color: var(--slate-600);">Must be physically residing in Singapore (holding Singapore NRIC or FIN).</p>
+                  <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">Age Range: 18 to 45 Years Old</h5>
+                  <p style="margin: 0; font-size: 0.9rem; color: var(--slate-600);">Must be physically residing in Singapore (holding Singapore NRIC or FIN). Note: If identified as a match before turning 21, parental consent is required to proceed with donation.</p>
                 </div>
               </div>
               <div style="display: flex; gap: 1rem; align-items: flex-start;">
                 <div style="width: 32px; height: 32px; border-radius: var(--radius-full); background: var(--primary-100); color: var(--primary-700); display: flex; align-items: center; justify-content: center; font-weight: bold; flex-shrink: 0;">2</div>
                 <div>
                   <h5 style="margin-bottom: 0.25rem; font-size: 1rem;">General Good Health</h5>
-                  <p style="margin: 0; font-size: 0.9rem; color: var(--slate-600);">No history of heart conditions, cancer, hepatitis B/C, HIV, or severe chronic illnesses.</p>
+                  <p style="margin: 0; font-size: 0.9rem; color: var(--slate-600);">No history of heart conditions, cancer, hepatitis B/C, HIV, or severe chronic illnesses. Eligibility is not limited to these conditions; visit the official <a href="https://bmdp.org" target="_blank" rel="noopener noreferrer" style="color: var(--primary-600); font-weight: 600;">BMDP website</a> for complete medical criteria.</p>
                 </div>
               </div>
               <div style="display: flex; gap: 1rem; align-items: flex-start;">
